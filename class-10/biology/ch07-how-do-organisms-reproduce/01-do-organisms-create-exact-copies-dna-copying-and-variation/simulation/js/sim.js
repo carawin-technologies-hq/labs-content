@@ -22,6 +22,8 @@
     return { rate: rate, p: p, n: n, mode: mode, perCopy: L * p, exact1: exact1, cells: Math.round(cells), exact: exact, expExact: exact * cells, changes: changes };
   }
   function val() { return model(+$('x').value, +$('y').value, $('mode').value); }
+  // read by the 3D view (dna3d.js)
+  window.__dnaVal = function () { var v = val(); return { v: v, prog: prog, err: copyErrors(v), tree: tree(v), src: v.mode === 'sexual' ? PARENT_B : PARENT }; };
 
   // sample lineage (deterministic per setting); value = number of differences from the original parent
   function tree(v) {
@@ -172,7 +174,7 @@
     else ins = 'Each DNA copy has about <strong>' + f(v.perCopy, 2) + ' changes</strong> in this 40-base gene, so only ' + pct(v.exact1) + ' of copies are exact. Errors are inherited and <strong>accumulate</strong>: after ' + gn + ' only ' + pct(v.exact) + ' of the ' + v.cells + ' cells still match the original. Offspring are <strong>similar but not identical</strong> — the basis of variation.';
     ins += v.rate >= 3 ? ' Too many changes can make the DNA unworkable and such a cell may die — the body design depends on reasonably accurate DNA copying.' : ' Some variation is useful: if the environment changes (for example water temperature rises), a few variants may survive where others die, helping the species last over time.';
     $('insight').innerHTML = ins;
-    if (reduce) { prog = 1; drawModel(v); $('phase').textContent = 'Animation paused (reduced motion)'; }
+    if (reduce) { prog = 1; if (!window.__r3ok) drawModel(v); $('phase').textContent = 'Animation paused (reduced motion)'; }
     drawInvestigation();
   }
 
@@ -181,7 +183,7 @@
     prog += dt / 4; // about 4 s per copy
     if (prog > 1.35) { prog = 0; copyNo++; }
     if (!$('explore').hidden) {
-      var s = drawModel(val());
+      var s = window.__r3ok ? (prog >= 1 ? 'Copy complete — cell divides' : 'Pairing base ' + (Math.min(L, Math.floor(prog * L)) + 1) + ' of ' + L) : drawModel(val());
       if (s !== lastStep) { lastStep = s; $('phase').textContent = s; }
     }
     requestAnimationFrame(frame);

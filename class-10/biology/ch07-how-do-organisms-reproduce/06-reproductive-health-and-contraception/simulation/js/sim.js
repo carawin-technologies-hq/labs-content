@@ -24,6 +24,7 @@
     return { m: m, k: k, use: use, yrs: yrs, p: p, cum: 1 - Math.pow(1 - p, yrs) };
   }
   function val() { return calc($('method').value, +$('x').value, +$('y').value); }
+  window.__contraVal = val;   // read by the 3D view (contra3d.js)
 
   function resize(c) {
     var r = c.getBoundingClientRect(); if (!r.width || !r.height) return null;
@@ -153,7 +154,7 @@
   }
   function frame(ts) {
     var dt = Math.min(0.05, (ts - (last || ts)) / 1000); last = ts; clock += dt;
-    if (!$('explore').hidden) drawModel(val());
+    if (!$('explore').hidden && !window.__r3ok) drawModel(val());
     requestAnimationFrame(frame);
   }
   ['x', 'y', 'method'].forEach(function (id) { $(id).addEventListener('input', update); $(id).addEventListener('change', update); });

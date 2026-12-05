@@ -21,6 +21,8 @@
       gamete: mode === 'sexual' ? N_CHR / 2 : null, offspring: N_CHR };
   }
   function val() { return model($('mode').value, +$('x').value, +$('y').value); }
+  // read by the 3D view (sexual3d.js)
+  window.__sexVal = function () { var v = val(); v.z = Z; return v; };
   function f(x, d) { return Number(x.toFixed(d)).toString(); }
   function resize(c) {
     var r = c.getBoundingClientRect(); if (!r.width || !r.height) return null;
@@ -142,12 +144,12 @@
     else if (v.alive === 0) s += 'When the water warms to ' + v.temp + ' °C, <strong>no offspring</strong> can tolerate it, so the whole population dies out.';
     else s += 'At ' + v.temp + ' °C only the <strong>' + v.alive + '</strong> variants with higher heat tolerance survive and carry the population forward. Variation helps a species survive changes in its niche and is the basis of evolution.';
     $('insight').innerHTML = s;
-    if (reduce) drawModel(v);
+    if (reduce && !window.__r3ok) drawModel(v);
     drawInvestigation();
   }
   function frame(ts) {
     var dt = Math.min(0.05, (ts - (last || ts)) / 1000); last = ts; tick += dt;
-    if (!$('explore').hidden) drawModel(val());
+    if (!$('explore').hidden && !window.__r3ok) drawModel(val());
     requestAnimationFrame(frame);
   }
 

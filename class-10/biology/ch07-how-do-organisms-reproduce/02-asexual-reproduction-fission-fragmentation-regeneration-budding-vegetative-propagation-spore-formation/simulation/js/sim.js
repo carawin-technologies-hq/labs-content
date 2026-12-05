@@ -37,6 +37,9 @@
     return { m: m, d: M[m], T: T, k: k, t: t, c: c, N: N, frac: (t % T) / T };
   }
 
+  // read by the 3D view (asex3d.js)
+  window.__asexVal = function () { var v = val(); return { v: v, p: reduce ? 0.8 : anim, fmt: fmtN(v.N) }; };
+
   function resize(c) {
     var r = c.getBoundingClientRect();
     if (!r.width || !r.height) return null;
@@ -232,14 +235,14 @@
       v.N > 1e6 ? ' In only ' + v.t + ' h one parent has become ' + fmtN(v.N) + ' individuals. Real growth slows when food and space run out, but this speed is why moulds and microbes spread so fast.' :
       ' Every cycle multiplies the number by ' + v.k + ', so growth is exponential, not linear. DNA copying is not perfectly accurate, so offspring are similar to, but not exactly identical with, the parent.';
     $('insight').innerHTML = v.d.info + extra;
-    if (reduce) { var st = drawModel(v); $('phase').textContent = v.d.stages[st]; }
+    if (reduce) { var st = window.__r3ok ? stageOf(0.8) : drawModel(v); $('phase').textContent = v.d.stages[st]; }
     drawInvestigation();
   }
 
   function frame(ts) {
     var dt = Math.min(0.05, (ts - (last || ts)) / 1000); last = ts;
     anim = (anim + dt / 4.5) % 1;
-    if (!$('explore').hidden) { var v = val(), st = drawModel(v), s = v.d.stages[st]; if ($('phase').textContent !== s) $('phase').textContent = s; }
+    if (!$('explore').hidden) { var v = val(), st = window.__r3ok ? stageOf(anim) : drawModel(v), s = v.d.stages[st]; if ($('phase').textContent !== s) $('phase').textContent = s; }
     requestAnimationFrame(frame);
   }
 

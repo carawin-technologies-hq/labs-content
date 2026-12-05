@@ -31,6 +31,7 @@
     return { d: d, c: c, s: s, total: total, reach: reach, timed: timed, enough: enough, fertile: fertile, fert: fert,
       L: lining(d, fert), egg: egg, phase: phaseName, next: next, focus: $('focus').value };
   }
+  window.__reproVal = val;   // read by the 3D view (repro3d.js)
   function f(x, d) { return Number(x.toFixed(d)).toString(); }
 
   function resize(c) {
@@ -261,7 +262,7 @@
       playAcc += dt;
       if (playAcc > 0.7) { playAcc = 0; $('x').value = (+$('x').value % 28) + 1; update(); }
     }
-    if (!$('explore').hidden) drawModel(val());
+    if (!$('explore').hidden && !window.__r3ok) drawModel(val());
     requestAnimationFrame(frame);
   }
 

@@ -22,6 +22,8 @@
     var m = model(+$('x').value, +$('y').value, +$('sl').value, +$('t').value);
     m.type = $('ptype').value; m.after = $('after').checked; return m;
   }
+  // read by the 3D view (flower3d.js)
+  window.__flowerVal = function () { return val(); };
   function stage(v) {
     if (v.pollen === 0) return 'No pollination';
     if (v.after && v.reached && v.seeds > 0) return 'Fruit & seed formation';
@@ -218,13 +220,13 @@
     else ins = '<strong>Fertilisation</strong>: the male germ cell from each pollen tube fuses with the female germ cell (egg) in an ovule to form a <strong>zygote</strong>. ' + v.seeds + ' of ' + v.ovules + ' ovules are fertilised. ' + (v.tubes > v.ovules ? 'Extra pollen tubes are wasted: each ovule is fertilised only once. ' : v.tubes < v.ovules ? 'Too few pollen tubes, so ' + v.unfert + ' ovule(s) stay unfertilised. ' : '') + 'Tick “Show changes after fertilisation” to see the fruit.';
     if (v.pollen > 0 && v.t > 0) ins += v.type === 'cross' ? ' Cross-pollination combines DNA from two parent plants, giving more <strong>variation</strong> in the offspring.' : ' Self-pollination uses germ cells from one plant, so the offspring show less variation.';
     $('insight').innerHTML = ins;
-    drawModel(v);
+    if (!window.__r3ok) drawModel(v);
     drawInvestigation();
   }
 
   function frame(ts) {
     clock += Math.min(0.05, (ts - (last || ts)) / 1000); last = ts;
-    if (!$('explore').hidden) drawModel(val());
+    if (!$('explore').hidden && !window.__r3ok) drawModel(val());
     requestAnimationFrame(frame);
   }
 
