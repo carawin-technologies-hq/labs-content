@@ -1,0 +1,30 @@
+{
+  "slug": "steps-of-the-scientific-method-c6",
+  "title": "Steps of the scientific method",
+  "description": "Find out why a torch stays dark: make a guess, change only one thing with your own hand and test it. Drop paper helicopters with short and long wings three times each and read the results on a chart. Swap plates until you know what the sparrows like best.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 1,
+    "chapter": "The Wonderful World of Science",
+    "topicNo": 3,
+    "topic": "Steps of the scientific method — observe, question, guess, test, conclude"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Guess Tester",
+    "description": "Observes, asks, guesses, tests and concludes, and goes round again when a guess does not fit.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find the fault in one torch after another: guess, change only one thing, test and guess again",
+    "Drop a paper helicopter from the same height with different wings and conclude from a chart",
+    "Swap three plates and find out if the food or the place brings the sparrows",
+    "Solve five problems about the steps of the scientific method"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Your guess does not fit the result of your test. What do you do next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Change the result"
+        },
+        {
+          "label": "B",
+          "text": "Make a new guess and test it"
+        },
+        {
+          "label": "C",
+          "text": "Say that the guess was right"
+        },
+        {
+          "label": "D",
+          "text": "Stop asking"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "You have learned something. Go back to the guess and test again."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which sentence is an observation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I will give the plant more water"
+        },
+        {
+          "label": "B",
+          "text": "Perhaps the plant gets too little water"
+        },
+        {
+          "label": "C",
+          "text": "Why are the leaves yellow?"
+        },
+        {
+          "label": "D",
+          "text": "The leaves of the plant are yellow"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "You can see yellow leaves. The others are a guess, a question and a plan for a test."
+    },
+    {
+      "type": "single_choice",
+      "question": "Meera puts new batteries and a new bulb into a torch at the same time. Now it glows. What does she know?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The old batteries were empty"
+        },
+        {
+          "label": "B",
+          "text": "The old bulb was broken"
+        },
+        {
+          "label": "C",
+          "text": "She cannot tell the reason"
+        },
+        {
+          "label": "D",
+          "text": "The switch was broken"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "She changed two things at once. One change at a time shows the reason."
+    },
+    {
+      "type": "single_choice",
+      "question": "You test whether longer wings make a paper helicopter fall more slowly. What do you change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the wing length"
+        },
+        {
+          "label": "B",
+          "text": "The wings and the height"
+        },
+        {
+          "label": "C",
+          "text": "The height and the paper"
+        },
+        {
+          "label": "D",
+          "text": "Nothing at all"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Change only one thing. Everything else stays the same."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why do we repeat a test several times?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Then we need no question"
+        },
+        {
+          "label": "B",
+          "text": "The results differ a little each time"
+        },
+        {
+          "label": "C",
+          "text": "Wind or chance can disturb one try"
+        },
+        {
+          "label": "D",
+          "text": "Then the guess is always right"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One single result can be far off. Several results show what is usual."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ten sparrows in Asha’s yard eat millet first, in many tries and at every place. What may she conclude?",
+      "options": [
+        {
+          "label": "A",
+          "text": "These sparrows like millet best"
+        },
+        {
+          "label": "B",
+          "text": "Millet is the best food for children"
+        },
+        {
+          "label": "C",
+          "text": "All birds like millet best"
+        },
+        {
+          "label": "D",
+          "text": "The place was not the reason"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "She may say only what she has tested: these sparrows, these foods, these places."
+    },
+    {
+      "type": "true_false",
+      "question": "A guess that does not fit is useless.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "It shows you what is not the reason. Then you make a better guess."
+    },
+    {
+      "type": "true_false",
+      "question": "You should make your guess before the test.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "After the test it is easy to say “I knew it”. A guess counts only before the result."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Observe, question, guess, ______, conclude. (4 letters)",
+      "correct_answer": [
+        "test"
+      ],
+      "marks": 1,
+      "explanation": "In the fourth step you try out whether your guess fits."
+    },
+    {
+      "type": "short_answer",
+      "question": "Kabir tests 5 wing lengths. He drops the helicopter 3 times with each length. How many drops is that? Write only the number.",
+      "correct_answer": [
+        "15"
+      ],
+      "marks": 1,
+      "explanation": "5 × 3 = 15 drops."
+    }
+  ]
+}

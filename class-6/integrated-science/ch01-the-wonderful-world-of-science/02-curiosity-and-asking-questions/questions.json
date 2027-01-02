@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does a curious child do with a strange leaf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Look closely and ask"
+        },
+        {
+          "label": "B",
+          "text": "Throw it away at once"
+        },
+        {
+          "label": "C",
+          "text": "Taste a little of it"
+        },
+        {
+          "label": "D",
+          "text": "Walk past it quickly"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Curious people look and ask. Never taste unknown things!"
+    },
+    {
+      "type": "single_choice",
+      "question": "Which sentence is an observation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It will surely rain again today."
+        },
+        {
+          "label": "B",
+          "text": "The ground is wet."
+        },
+        {
+          "label": "C",
+          "text": "Somebody was careless with water."
+        },
+        {
+          "label": "D",
+          "text": "It must have rained in the night."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "You can see and feel that the ground is wet. The other sentences are guesses."
+    },
+    {
+      "type": "single_choice",
+      "question": "Something in a closed box rolls at a gentle tilt. What can it be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An eraser"
+        },
+        {
+          "label": "B",
+          "text": "A book"
+        },
+        {
+          "label": "C",
+          "text": "A marble"
+        },
+        {
+          "label": "D",
+          "text": "A flat stone"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Round things roll off at once. Flat things slide only when the box is steep."
+    },
+    {
+      "type": "single_choice",
+      "question": "A shoe mark lies on top of a cycle line. What does this tell you?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The shoe came before the cycle"
+        },
+        {
+          "label": "B",
+          "text": "The shoe came after the cycle"
+        },
+        {
+          "label": "C",
+          "text": "The child was sad"
+        },
+        {
+          "label": "D",
+          "text": "The cycle was very fast"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "The mark on top is the newest one."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which questions can a test answer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Which flower is the most beautiful?"
+        },
+        {
+          "label": "B",
+          "text": "Which of two balls bounces higher?"
+        },
+        {
+          "label": "C",
+          "text": "How many petals does this flower have?"
+        },
+        {
+          "label": "D",
+          "text": "Which song is the nicest?"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "You can count petals and compare how high balls bounce. What is beautiful or nice, each person feels differently."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You must not open a box. What helps you to find out what is inside?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Giving it a name"
+        },
+        {
+          "label": "B",
+          "text": "Holding a magnet to it"
+        },
+        {
+          "label": "C",
+          "text": "Shaking it and listening"
+        },
+        {
+          "label": "D",
+          "text": "Painting it red"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Shaking and a magnet give you clues. A new colour or a name does not."
+    },
+    {
+      "type": "true_false",
+      "question": "A guess is the same as an observation.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "An observation is what you see or measure. A guess is what you think is the reason."
+    },
+    {
+      "type": "true_false",
+      "question": "Each clue can rule out some of the possible answers.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "If the box goes “clink”, a rubber ball is ruled out."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The wish to know something is called ______.",
+      "correct_answer": [
+        "curiosity"
+      ],
+      "marks": 1,
+      "explanation": "It is the beginning of all science."
+    },
+    {
+      "type": "short_answer",
+      "question": "Eight things could be in a box. Your clues rule out six of them. How many things are left? Write only the number.",
+      "correct_answer": [
+        "2"
+      ],
+      "marks": 1,
+      "explanation": "8 − 6 = 2. You need one more clue."
+    }
+  ]
+}

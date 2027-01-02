@@ -1,0 +1,30 @@
+{
+  "slug": "curiosity-and-asking-questions-c6",
+  "title": "Curiosity and asking questions",
+  "description": "Tilt and shake a closed box, hold a magnet to it, put it on a scale and cross out what cannot be inside. Read tracks in the mud: what do you see, and what do you only guess? Then turn two word wheels, build questions about a garden in the evening and find out which ones a test can answer.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 1,
+    "chapter": "The Wonderful World of Science",
+    "topicNo": 2,
+    "topic": "Curiosity and asking questions"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Question Finder",
+    "description": "Looks closely, tells seeing from guessing and asks questions that a test can answer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Find out what is in a closed box: tilt it, shake it, hold a magnet to it, weigh it and cross out what does not fit",
+    "Read tracks in the mud: sort what you see from what you guess and find out who came first",
+    "Build questions with two word wheels and find out which ones a test can answer",
+    "Solve five problems about looking, guessing and asking"
+  ]
+}
