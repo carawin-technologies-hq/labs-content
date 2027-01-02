@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What is a natural resource?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Something that is made in a factory"
+        },
+        {
+          "label": "B",
+          "text": "Something that nobody needs"
+        },
+        {
+          "label": "C",
+          "text": "Only things that we can eat"
+        },
+        {
+          "label": "D",
+          "text": "Something from nature that we use"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Air, water, sunlight, soil, forests, minerals and fossil fuels are natural resources."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which gas makes up most of the air?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Natural gas"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "About 78 of 100 parts of the air are nitrogen. About 21 are oxygen."
+    },
+    {
+      "type": "single_choice",
+      "question": "You shake soil with water and let it stand. What reaches the bottom first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clay"
+        },
+        {
+          "label": "B",
+          "text": "Sand"
+        },
+        {
+          "label": "C",
+          "text": "Silt"
+        },
+        {
+          "label": "D",
+          "text": "Humus"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Sand has the coarsest grains. They sink fastest."
+    },
+    {
+      "type": "single_choice",
+      "question": "Coal formed mainly from the remains of ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "snow on high mountains"
+        },
+        {
+          "label": "B",
+          "text": "metal in rocks"
+        },
+        {
+          "label": "C",
+          "text": "plants of ancient swamp forests"
+        },
+        {
+          "label": "D",
+          "text": "sand on the beach"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The plants were buried deep for millions of years."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two are fossil fuels?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sunlight"
+        },
+        {
+          "label": "B",
+          "text": "Coal"
+        },
+        {
+          "label": "C",
+          "text": "Petroleum"
+        },
+        {
+          "label": "D",
+          "text": "Wind"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Coal, petroleum and natural gas are fossil fuels."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two metals do people get from minerals in rocks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wood"
+        },
+        {
+          "label": "B",
+          "text": "Copper"
+        },
+        {
+          "label": "C",
+          "text": "Humus"
+        },
+        {
+          "label": "D",
+          "text": "Iron"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Wood comes from trees. Humus is a part of soil."
+    },
+    {
+      "type": "true_false",
+      "question": "Most of the water on the Earth is fresh water that we can drink.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "About 97 of 100 parts are salty sea water. Most of the rest is ice."
+    },
+    {
+      "type": "true_false",
+      "question": "Green plants use sunlight to make their food.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "And almost all animals live on plants or on animals that eat plants."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Moving air is called ______.",
+      "correct_answer": [
+        "wind"
+      ],
+      "marks": 1,
+      "explanation": "Wind can turn a windmill or a wind turbine."
+    },
+    {
+      "type": "short_answer",
+      "question": "Think of 100 balloons full of air, sorted by gas. 78 hold nitrogen and 21 hold oxygen. How many balloons hold other gases? Write only the number.",
+      "correct_answer": [
+        "1"
+      ],
+      "marks": 1,
+      "explanation": "78 + 21 = 99, and 100 − 99 = 1."
+    }
+  ]
+}

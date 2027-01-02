@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does sustainable use mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Using as much as possible today, before others take it"
+        },
+        {
+          "label": "B",
+          "text": "Using only things that are new"
+        },
+        {
+          "label": "C",
+          "text": "Never using anything from nature"
+        },
+        {
+          "label": "D",
+          "text": "Using something so that enough is left for later"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "We may use nature, but in such a way that it lasts."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is the first rain after dry weeks led away and not into the tank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is too cold"
+        },
+        {
+          "label": "B",
+          "text": "It washes dirt off the roof"
+        },
+        {
+          "label": "C",
+          "text": "It is too heavy for the pipe"
+        },
+        {
+          "label": "D",
+          "text": "It is salty"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Dust and bird droppings lie on the roof. The first rain carries them along."
+    },
+    {
+      "type": "single_choice",
+      "question": "A johad is ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "a small dam of earth"
+        },
+        {
+          "label": "B",
+          "text": "a fishing net"
+        },
+        {
+          "label": "C",
+          "text": "a long pipe made of bamboo"
+        },
+        {
+          "label": "D",
+          "text": "a kind of pump"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It holds back rainwater in a valley, so that the water sinks in and fills the wells."
+    },
+    {
+      "type": "single_choice",
+      "question": "Fishers use a net with wide holes. Why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "More fish of every size stay in it"
+        },
+        {
+          "label": "B",
+          "text": "Water cannot run through it"
+        },
+        {
+          "label": "C",
+          "text": "Young fish can slip through and grow up"
+        },
+        {
+          "label": "D",
+          "text": "The net looks nicer"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The young fish grow up and lay eggs. So there are fish in later years, too."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things help a lake to have fish for many years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Letting young fish slip through the net"
+        },
+        {
+          "label": "B",
+          "text": "Catching as many young fish as possible"
+        },
+        {
+          "label": "C",
+          "text": "Nets with very narrow holes"
+        },
+        {
+          "label": "D",
+          "text": "Rest in the months when the fish lay eggs"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Fish need time to lay eggs and to grow up."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things are true about a sacred grove?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its soil soaks up rain"
+        },
+        {
+          "label": "B",
+          "text": "All its trees are cut each year"
+        },
+        {
+          "label": "C",
+          "text": "A village protects it"
+        },
+        {
+          "label": "D",
+          "text": "It is a tank for petrol"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The grove is a protected piece of forest. Its loose soil stores rainwater."
+    },
+    {
+      "type": "true_false",
+      "question": "Water in a bamboo pipe runs uphill if the pipe is long enough.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Without a pump, water runs only downhill. So each pipe must slope."
+    },
+    {
+      "type": "true_false",
+      "question": "If you repair a bag, less new material is needed.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "A little thread is enough. A new bag needs new cloth."
+    },
+    {
+      "type": "fill_blank",
+      "question": "In Meghalaya, some farmers lead spring water to their plants through pipes made of ______.",
+      "correct_answer": [
+        "bamboo"
+      ],
+      "marks": 1,
+      "explanation": "The water runs downhill through them and reaches the plants drop by drop."
+    },
+    {
+      "type": "short_answer",
+      "question": "10 mm of rain falls on a flat roof of 12 square metres. How many litres is this? Write only the number.",
+      "correct_answer": [
+        "120"
+      ],
+      "marks": 1,
+      "explanation": "1 mm on 1 square metre is 1 litre. 10 × 12 = 120 litres."
+    }
+  ]
+}

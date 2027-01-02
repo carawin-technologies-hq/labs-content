@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which of these resources is renewable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Petroleum"
+        },
+        {
+          "label": "B",
+          "text": "Coal"
+        },
+        {
+          "label": "C",
+          "text": "Natural gas"
+        },
+        {
+          "label": "D",
+          "text": "Sunlight"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The Sun shines again every day. The other three are fossil fuels."
+    },
+    {
+      "type": "single_choice",
+      "question": "What was coal mainly made from?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sand from the desert"
+        },
+        {
+          "label": "B",
+          "text": "Bones of dinosaurs"
+        },
+        {
+          "label": "C",
+          "text": "Melted iron"
+        },
+        {
+          "label": "D",
+          "text": "Plants of old swamp forests"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Swamp plants were buried deep for millions of years. Dinosaurs did not become coal."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is soil counted as non-renewable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rain brings new soil every year"
+        },
+        {
+          "label": "B",
+          "text": "Plants cannot grow in it"
+        },
+        {
+          "label": "C",
+          "text": "It forms very slowly"
+        },
+        {
+          "label": "D",
+          "text": "It is made in factories"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "One centimetre of soil takes hundreds of years or more."
+    },
+    {
+      "type": "single_choice",
+      "question": "Each year 20 new trees grow up in a forest. How many trees can a village cut each year so that the forest does not get smaller?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 trees"
+        },
+        {
+          "label": "B",
+          "text": "50 trees"
+        },
+        {
+          "label": "C",
+          "text": "40 trees"
+        },
+        {
+          "label": "D",
+          "text": "20 trees"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "If no more trees are cut than grow up, the forest stays."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two are made from petroleum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wood"
+        },
+        {
+          "label": "B",
+          "text": "Rainwater"
+        },
+        {
+          "label": "C",
+          "text": "Petrol"
+        },
+        {
+          "label": "D",
+          "text": "Diesel"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Petrol, diesel and kerosene are made from petroleum."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which two things must happen so that swamp plants become coal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Millions of years pass"
+        },
+        {
+          "label": "B",
+          "text": "They lie in the open air"
+        },
+        {
+          "label": "C",
+          "text": "Somebody waters them"
+        },
+        {
+          "label": "D",
+          "text": "They are buried deep"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "No air may get in. Then weight, heat and a very long time do the rest."
+    },
+    {
+      "type": "true_false",
+      "question": "A forest can never run out, because it is renewable.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "If more trees are cut than grow up, the forest gets smaller and can be gone one day."
+    },
+    {
+      "type": "true_false",
+      "question": "A battery can keep electricity from the day for the night.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "It does not make electricity. It keeps some for later."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Coal, petroleum and natural gas are called ______ fuels. The word has 6 letters.",
+      "correct_answer": [
+        "fossil"
+      ],
+      "marks": 1,
+      "explanation": "They were made from the remains of living things, millions of years ago."
+    },
+    {
+      "type": "short_answer",
+      "question": "A coal seam holds 300 loads of coal. People take 10 loads each year. After how many years is it empty? Write only the number.",
+      "correct_answer": [
+        "30"
+      ],
+      "marks": 1,
+      "explanation": "300 ÷ 10 = 30. In this time no new coal forms."
+    }
+  ]
+}
