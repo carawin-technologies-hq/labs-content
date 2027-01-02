@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "With what does science begin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wearing a white coat"
+        },
+        {
+          "label": "B",
+          "text": "Learning a book by heart"
+        },
+        {
+          "label": "C",
+          "text": "Being curious and asking"
+        },
+        {
+          "label": "D",
+          "text": "Buying a microscope"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Somebody wonders about something and asks a question."
+    },
+    {
+      "type": "single_choice",
+      "question": "Why is science like a jigsaw puzzle that never ends?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each new answer brings new questions"
+        },
+        {
+          "label": "B",
+          "text": "Nobody wants to finish it"
+        },
+        {
+          "label": "C",
+          "text": "Some of the pieces are always lost"
+        },
+        {
+          "label": "D",
+          "text": "It has only a few pieces"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "When one gap is filled, new gaps appear beside it."
+    },
+    {
+      "type": "single_choice",
+      "question": "A new find does not fit your old idea. What do you do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stop asking questions"
+        },
+        {
+          "label": "B",
+          "text": "Look again and change the idea"
+        },
+        {
+          "label": "C",
+          "text": "Say that the new find is silly"
+        },
+        {
+          "label": "D",
+          "text": "Hide the new find"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "Good ideas can be changed when new finds show something else."
+    },
+    {
+      "type": "single_choice",
+      "question": "Where would you meet a fish that carries its own little lamp?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In the deep, dark sea"
+        },
+        {
+          "label": "B",
+          "text": "In a sunny pond"
+        },
+        {
+          "label": "C",
+          "text": "In the clouds"
+        },
+        {
+          "label": "D",
+          "text": "On a coral near the beach"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "Below about 1 km there is no sunlight in the sea."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Who is thinking like a scientist?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A repairer who looks for the hole in a tube"
+        },
+        {
+          "label": "B",
+          "text": "A boy who says “It is so because I say so”"
+        },
+        {
+          "label": "C",
+          "text": "A girl who copies an answer without reading it"
+        },
+        {
+          "label": "D",
+          "text": "A cook who finds out why the dal is too thick"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "They ask, try something and look at what happens."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these are higher than the top of Mount Everest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A space station"
+        },
+        {
+          "label": "B",
+          "text": "A cloud at 2 km"
+        },
+        {
+          "label": "C",
+          "text": "A weather balloon at 30 km"
+        },
+        {
+          "label": "D",
+          "text": "A coral in the sea"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "The top of Mount Everest is 8 849 m high. That is nearly 9 km."
+    },
+    {
+      "type": "true_false",
+      "question": "A cycle repairer can think like a scientist.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "They ask, guess, test and look. That is what counts, not the job."
+    },
+    {
+      "type": "true_false",
+      "question": "One day all questions of science will be answered and nothing will be left.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Each answer brings new questions."
+    },
+    {
+      "type": "fill_blank",
+      "question": "The wish to know more about things is called ______.",
+      "correct_answer": [
+        "curiosity"
+      ],
+      "marks": 1,
+      "explanation": "Curiosity makes us look closely and ask."
+    },
+    {
+      "type": "short_answer",
+      "question": "A plane flies 11 km high. A weather balloon is 30 km high. How many kilometres higher is the balloon? Write only the number.",
+      "correct_answer": [
+        "19"
+      ],
+      "marks": 1,
+      "explanation": "30 − 11 = 19 km."
+    }
+  ]
+}

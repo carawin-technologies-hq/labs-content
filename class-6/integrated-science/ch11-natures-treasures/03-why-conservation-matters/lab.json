@@ -1,0 +1,30 @@
+{
+  "slug": "why-conservation-matters-c6",
+  "title": "Why conservation matters",
+  "description": "Move a watering can over a bare and a green bed on a slope, compare the two jars and plant a few clumps of grass so that the soil stays. Dig rain pits and lead well water to the fields through six years, one of them dry. Hold a jug under taps and pipes at home, find out what is lost in a day and mend the biggest losses first.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Nature's Treasures",
+    "topicNo": 3,
+    "topic": "Why conservation matters"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Drop Saver",
+    "description": "Keeps soil on the slope, water in the well and drops in the tap.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Let it rain on a bare and a green bed, then plant a few clumps of grass so that the soil stays",
+    "Dig rain pits and share the water of a village well through six years with one dry year",
+    "Measure lost water at home with a jug, mend the biggest losses first and use water twice",
+    "Solve five problems about saving soil and water"
+  ]
+}

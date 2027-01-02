@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "What does conservation mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To take as much as we can today"
+        },
+        {
+          "label": "B",
+          "text": "To use things from nature with care, so that enough is left"
+        },
+        {
+          "label": "C",
+          "text": "To keep all animals in cages"
+        },
+        {
+          "label": "D",
+          "text": "To use nothing from nature"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "marks": 1,
+      "explanation": "We use what we need, waste nothing and leave enough for others and for tomorrow."
+    },
+    {
+      "type": "single_choice",
+      "question": "After heavy rain the water from a slope is brown. What does this show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The slope has a lot of grass"
+        },
+        {
+          "label": "B",
+          "text": "The rain is brown"
+        },
+        {
+          "label": "C",
+          "text": "The water is good to drink"
+        },
+        {
+          "label": "D",
+          "text": "Soil is carried away"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "The brown colour is soil that the water takes along."
+    },
+    {
+      "type": "single_choice",
+      "question": "Each year 8 drops of water sink into the ground and 11 drops are pumped up. What happens to the water level?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays the same"
+        },
+        {
+          "label": "B",
+          "text": "It rises"
+        },
+        {
+          "label": "C",
+          "text": "It falls"
+        },
+        {
+          "label": "D",
+          "text": "It falls only in the first year"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "More is taken out than sinks in, so the level falls every year."
+    },
+    {
+      "type": "single_choice",
+      "question": "Which water would you give to the plants in the yard to save fresh water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water in which vegetables were washed"
+        },
+        {
+          "label": "B",
+          "text": "Soapy water from the clothes"
+        },
+        {
+          "label": "C",
+          "text": "Salty sea water"
+        },
+        {
+          "label": "D",
+          "text": "Water from a drinking bottle"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "marks": 1,
+      "explanation": "It has no soap in it and would be poured away."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How does grass on a slope help?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes the slope steeper"
+        },
+        {
+          "label": "B",
+          "text": "It stops the rain clouds"
+        },
+        {
+          "label": "C",
+          "text": "Its roots hold the soil"
+        },
+        {
+          "label": "D",
+          "text": "More water sinks in"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "explanation": "Roots hold the soil, and the grass slows the water down."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What helps to keep enough water in a village well?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Digging rain pits"
+        },
+        {
+          "label": "B",
+          "text": "Cutting the trees"
+        },
+        {
+          "label": "C",
+          "text": "Using less water in a dry year"
+        },
+        {
+          "label": "D",
+          "text": "Leaving the pump on all day"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "explanation": "Pits let more rain sink in. In a dry year less sinks in, so people use less."
+    },
+    {
+      "type": "true_false",
+      "question": "A row of grass across a slope holds more soil than a line of grass down the slope.",
+      "correct_answer": [
+        "True"
+      ],
+      "marks": 1,
+      "explanation": "Across the slope, the water meets grass on every way down."
+    },
+    {
+      "type": "true_false",
+      "question": "To save water we should drink less.",
+      "correct_answer": [
+        "False"
+      ],
+      "marks": 1,
+      "explanation": "Our body needs water. We save the water that is wasted."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Water that fills the gaps between sand and stones under the ground is called ______ (one word).",
+      "correct_answer": [
+        "groundwater"
+      ],
+      "marks": 1,
+      "explanation": "Wells reach down to the groundwater."
+    },
+    {
+      "type": "short_answer",
+      "question": "A pipe loses 2 litres of water in one minute. How many litres does it lose in 30 minutes? Write only the number.",
+      "correct_answer": [
+        "60"
+      ],
+      "marks": 1,
+      "explanation": "2 × 30 = 60 litres."
+    }
+  ]
+}

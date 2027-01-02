@@ -1,0 +1,30 @@
+{
+  "slug": "natural-resources-c6",
+  "title": "Natural resources: air, water, sunlight, soil and more",
+  "description": "Put a small wind turbine on a hill and keep it turned into the changing wind until the water tank is full. Dig up soil in three places, shake it with water, let it settle and search it with a magnifying glass. Turn a solar cooker after the Sun and tilt its mirror until the rice is done. Forests, minerals and fossil fuels wait in the study texts and in the challenge.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Nature's Treasures",
+    "topicNo": 1,
+    "topic": "Natural resources — air, water, sunlight, soil, forests, minerals, fossil fuels"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Treasure Finder",
+    "description": "Knows the treasures of nature: air, water, sunlight, soil, forests, minerals and fossil fuels.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Put a wind turbine on a hill and turn it into the changing wind so that it pumps a tank full of water",
+    "Dig up forest, field and river bank soil, shake it in a jar, let it settle and find the living things in it",
+    "Turn a solar cooker after the Sun and tilt its mirror hour by hour until the rice is done",
+    "Solve five problems about air, water, forests, minerals and fossil fuels"
+  ]
+}

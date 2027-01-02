@@ -1,0 +1,30 @@
+{
+  "slug": "renewable-and-non-renewable-resources-c6",
+  "title": "Renewable and non-renewable resources",
+  "description": "Pull two levers that decide how much is taken each year from a forest and from a coal seam, and find the most that can be taken for ever. Lay swamp plants, mud and sand on each other and turn a wheel through 300 million years until coal is there. Build solar panels, wind turbines, a water wheel and batteries so that a village needs as little coal as possible.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Nature's Treasures",
+    "topicNo": 2,
+    "topic": "Renewable and non-renewable resources"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Forever Finder",
+    "description": "Knows what nature makes again, what it does not, and how much can be taken for ever.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Decide by hand how much is taken each year from a forest and a coal seam and find out what lasts",
+    "Lay plants, mud and sand and turn a time wheel through 300 million years until coal is there",
+    "Plan sun, wind, water and batteries for a village and read from the board when coal is needed",
+    "Solve five problems about renewable and non-renewable resources"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "science-is-everywhere-c6",
+  "title": "Science is everywhere",
+  "description": "Drive a lift by hand from the deepest sea to the space station, put six things at their height and find three animals in the dark with a lamp. Lay a giant jigsaw piece by piece, change your guess about the picture and move a piece that lies in the wrong place. Turn a cycle tube through a tub of water, look for bubbles and stick patches on the holes.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 1,
+    "chapter": "The Wonderful World of Science",
+    "topicNo": 1,
+    "topic": "Science is everywhere"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wonder Scout",
+    "description": "Looks closely from the sea floor to space and never stops asking.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Drive a lift from the deepest sea to the space station, put six things at their height and find three animals in the dark",
+    "Lay a giant jigsaw, guess the picture again and again and move the piece that lies in the wrong place",
+    "Find the hidden holes of a cycle tube with water and bubbles and patch them",
+    "Solve five problems about science everywhere"
+  ]
+}

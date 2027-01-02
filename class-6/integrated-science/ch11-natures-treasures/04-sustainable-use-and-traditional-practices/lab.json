@@ -1,0 +1,30 @@
+{
+  "slug": "sustainable-use-and-traditional-practices-c6",
+  "title": "Sustainable use and traditional practices",
+  "description": "Build roof rainwater harvesting by hand: gutter, pipe, filter layers and lid, then turn the flap at the right moment and count the litres. Set the forks of bamboo pipes as in the hills of Meghalaya so that water runs downhill to four plants. Choose the holes of a net and the rest months of a lake and see what ten years bring.",
+  "subject": "Integrated science",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 11,
+    "chapter": "Nature's Treasures",
+    "topicNo": 4,
+    "topic": "Sustainable use and traditional practices"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wisdom Keeper",
+    "description": "Knows old and new ways to use water, forests and fish so that they last.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Fit gutter, pipe, filter and lid to a house by hand, turn the flap in the rain and count the litres",
+    "Set forks and holes of bamboo pipes so that water runs downhill and four plants get the right number of drops",
+    "Choose net holes and rest months year by year so that a lake feeds a village for ten years",
+    "Solve five problems about rainwater, johads, sacred groves, nets and repair"
+  ]
+}
